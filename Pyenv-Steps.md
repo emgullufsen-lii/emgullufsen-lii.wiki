@@ -9,7 +9,8 @@ eval "$(pyenv init -)"
 ```
 * Evaluate the new `~/.bash_profile`: `source ~/.bash_profile`
 * Check you can execute `pyenv`: `which pyenv` (should output path to pyenv binary)
-* Use pyenv to install desired interpreter: `pyenv install 3.10`
+* Run `eval "$(pyenv virtualenv-init -)"`
+* Use pyenv to install desired interpreter: `pyenv install 3.10` (this will take a few minutes, you may get two warnings about bz2 library and sqlite3 library, ignore these).
 * Create a _pyenv virtualenv_: `pyenv virtualenv 3.10 pyenv_virtualenv_0` (last arg is just a name, can be anything)
 * Activate pyenv virtualenv: `pyenv activate pyenv_virtualenv_0`
 * Test you are using the new interpreter: `python --version` (should output `3.10.x`, where x is probably 12)
